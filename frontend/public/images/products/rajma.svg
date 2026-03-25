@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3E7EA"/>
+      <stop offset="1" stop-color="#D6A1AE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g fill="#7A1E2C" opacity="0.9">
+    <ellipse cx="420" cy="500" rx="90" ry="120"/>
+    <ellipse cx="540" cy="520" rx="90" ry="120"/>
+    <ellipse cx="660" cy="500" rx="90" ry="120"/>
+    <ellipse cx="780" cy="520" rx="90" ry="120"/>
+  </g>
+  <g fill="#2A3B2F" opacity="0.9" font-family="ui-sans-serif, system-ui" text-anchor="middle">
+    <text x="600" y="180" font-size="64" font-weight="700">Rajma</text>
+  </g>
+</svg>
